@@ -42,7 +42,11 @@
         "authentication": "apifyApi",
         "resource": "Actors",
         "operation": "Run actor and get dataset",
-        "actorId": "viable_crewel~telegram-channel-scraper",
+        "actorId": {
+          "__rl": true,
+          "mode": "id",
+          "value": "0vj8TijDpZ5I12pfJ"
+        },
         "actorInputMode": "json",
         "customBody": "{\n  \"channels\": [\n    \"durov\",\n    \"telegram\"\n  ],\n  \"searchText\": \"update\",\n  \"maxPostsPerChannel\": 50,\n  \"onlyNewPosts\": true\n}"
       },
